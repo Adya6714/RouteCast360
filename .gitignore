@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.venv*/
+.tmp/
+*.pyc
+
+# Jupyter and logs
+catboost_info/
+*.tfevents
+
+# Data (keep small CSVs optional; exclude large/raws)
+transactions.csv
+submission.csv
+submission_file.csv
+
+# Envs and caches
+redbus-env/
+.cache/ 
